@@ -1,0 +1,24 @@
+# Variáveis de ambiente (contém dados sensíveis)
+.env
+
+# Dados do Docker (caso armazenados localmente)
+data/
+backups/
+
+# Logs
+*.log
+logs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporários
+tmp/
+temp/
