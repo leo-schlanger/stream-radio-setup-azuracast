@@ -1,0 +1,15 @@
+# ===========================================
+# CONFIGURACOES DE LOCATION (todos os vhosts)
+# ===========================================
+
+# Desabilita buffering para streams de audio
+location ~* \.(mp3|ogg|aac|flac|wav)$ {
+    proxy_buffering off;
+    proxy_cache off;
+}
+
+# Cache para assets estaticos
+location ~* \.(css|js|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot)$ {
+    expires 30d;
+    add_header Cache-Control "public, immutable";
+}

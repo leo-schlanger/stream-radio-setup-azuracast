@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   # ===========================================
   # NGINX PROXY REVERSO
@@ -17,7 +15,8 @@ services:
       - nginx_vhost:/etc/nginx/vhost.d
       - nginx_html:/usr/share/nginx/html
       - ./nginx/custom.conf:/etc/nginx/conf.d/custom.conf:ro
-      - ./nginx/vhost.d:/etc/nginx/vhost.d/custom:ro
+      - ./nginx/default:/etc/nginx/vhost.d/default:ro
+      - ./nginx/default_location:/etc/nginx/vhost.d/default_location:ro
     environment:
       - TRUST_DOWNSTREAM_PROXY=false
     logging:
